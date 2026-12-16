@@ -118,6 +118,18 @@ Code de sortie : `0` si `valide`, `1` pour tout autre état, `2` en cas
 d'erreur d'usage (dont un `--now` illisible) — utilisable tel quel dans
 un script ou un pipeline de conformité.
 
+### Utiliser via MCP (Claude, Cursor…) / Use via MCP
+
+Cet outil est également exposé localement aux assistants IA compatibles MCP via [`kanibal-tools-mcp`](https://github.com/kanibal-studio/kanibal-tools-mcp) (`check_telemarketing_consent`) :
+
+```bash
+claude mcp add kanibal-tools -- uvx kanibal-tools-mcp
+```
+
+Une démo web locale (calcul côté navigateur, aucune donnée transmise) est disponible sur [altavista360.com/verificateur-consentement](https://altavista360.com/verificateur-consentement/).
+
+EN: Also available locally to MCP-compatible AI assistants via [`kanibal-tools-mcp`](https://github.com/kanibal-studio/kanibal-tools-mcp) (`check_telemarketing_consent`).
+
 ## Sémantique précise
 
 Ordre de décision (le premier critère vérifié l'emporte) :
@@ -220,7 +232,7 @@ Trusted Publishing. Historique des versions : [CHANGELOG.md](CHANGELOG.md).
 
 ## Maintenu par
 
-[Altavista360](https://altavista360.com) — centre d'appels multilingue et plateformes de conseil en ligne pour l'Europe et le Canada. Cette bibliothèque est extraite de notre garde de consentement en production. Nos autres outils : [kanibal-studio](https://github.com/kanibal-studio).
+[Altavista360](https://altavista360.com) — centre d'appels multilingue et plateformes de conseil en ligne pour l'Europe et le Canada. Cette bibliothèque est extraite de notre garde de consentement en production. Nos autres outils : [kanibal-studio](https://github.com/kanibal-studio) et [altavista360.com/outils](https://altavista360.com/outils/).
 
 EN: Maintained by [Altavista360](https://altavista360.com), a multilingual call-center and online-advice company (Europe & Canada) — extracted from our production consent gate.
 
